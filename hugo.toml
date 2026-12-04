@@ -1,0 +1,58 @@
+baseURL = "https://ccccccccccccccllll77-ui.github.io/"
+title = "安全学习笔记"
+locale = "zh-cn"
+defaultContentLanguage = "zh-cn"
+hasCJKLanguage = true
+theme = "stack"
+
+# 每页文章数
+[pagination]
+    pagerSize = 5
+
+# 链接结构
+[permalinks]
+    post = "/p/:slug/"
+    page = "/:slug/"
+
+# 主题参数
+[params]
+    mainSections = ["post"]
+    rssFullContent = true
+    SortBy = "default"
+
+    [params.footer]
+        since = 2026
+        customText = ""
+
+    [params.sidebar]
+        compact = false
+        avatar = "img/avatar.png"
+        emoji = "🛡️"
+        subtitle = "记录 Web 安全、资产测绘与合规基础的学习过程"
+
+    [params.article]
+        headingAnchor = false
+        math = false
+        toc = true
+        readingTime = true
+
+        [params.article.license]
+            enabled = true
+            default = "Licensed under CC BY-NC-SA 4.0"
+
+    [params.widgets]
+        homepage = [
+            { type = "search" },
+            { type = "archives", params = { limit = 5 } },
+            { type = "categories", params = { limit = 10 } },
+            { type = "tag-cloud", params = { limit = 10 } },
+        ]
+        page = [{ type = "toc" }]
+
+    [params.comments]
+        enabled = false
+        provider = "disqus"
+
+    [params.colorScheme]
+        toggle = true
+        default = "auto"
