@@ -1,11 +1,13 @@
 ---
-title: "基于表单的暴力破解"
+title: "暴力破解"
 date: 2026-12-04
 categories: ["实验记录"]
 tags: ["暴力破解", "验证码绕过", "Burp Suite", "Web 安全"]
 slug: "brute-force"
 description: "Burp Suite Intruder 爆破账号密码，以及服务端与客户端两种验证码绕过思路"
 ---
+
+## 基于表单的暴力破解
 
 ![](/img/brute-force/image1.png)
 
