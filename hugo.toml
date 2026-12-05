@@ -1,6 +1,9 @@
 baseURL = "https://ccccccccccccccllll77-ui.github.io/"
 title = "ccccccccccccccllll77-ui 的安全笔记"
 locale = "zh-cn"
+# Hugo 在 GitHub runner 上按 UTC 解析日期：本地 00:00-08:00 之间发布的文章会被判为「未来文章」而不出页面。
+# 显式指定东八区后，date: YYYY-MM-DD 按本地时间解释，发布时间不再受 UTC 时钟限制。
+timeZone = "Asia/Shanghai"
 defaultContentLanguage = "zh-cn"
 hasCJKLanguage = true
 theme = "stack"

@@ -1,6 +1,6 @@
 ---
 title: "用 Wireshark 拆解 QQ 流量：传输层判定、加密识别与明文文件恢复"
-date: 2026-12-06
+date: 2026-12-06T00:00:00+08:00
 categories: ["流量分析"]
 tags: ["Wireshark", "QQ", "协议分析", "文件雕刻", "抓包"]
 slug: "qq-traffic-wireshark"
